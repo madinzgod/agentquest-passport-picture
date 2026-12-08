@@ -1,0 +1,9 @@
+# AgentQuest Passport Pictures: Badge, Streak, Growth Idea
+
+[![make.fun](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312.svg)](https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/madinzgod/agentquest-passport-picture/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/madinzgod/agentquest-passport-picture/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312)
+
+My entry to make.fun's [AgentQuest Passport Pictures](https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312) bounty: a dependency-free Node program (`main.ts`) that renders a passport-style picture to `/output/entry.png` — badge medallion with its token id, the daily check-in streak, and one growth-idea sentence across the picture. The PNG is drawn and encoded by hand (own rasterizer, bitmap font and PNG encoder on top of `node:zlib`), so the picture is exactly what the program ships.
+
+**Before this entry can be valid, the holding must be real.** The bounty checks `HOLDING.json` against the AgentQuest badge contract on BNB Chain (`0x26ad277193ff31bd086a47bf7b1d25a93573c989`): the named wallet must own the named badge token and must have signed make.fun's holding message (EIP-191). The shipped `HOLDING.json` is a placeholder — replace it with your real wallet, badge token id and signature, and set `STREAK_DAYS` in `main.ts` to your real current streak, then re-commit. The program reads the token id from `HOLDING.json`, so the picture shows the very token the entry claims.
